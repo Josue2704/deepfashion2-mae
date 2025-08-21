@@ -1,0 +1,32 @@
+# ── Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.ipynb_checkpoints
+.Python
+.python-version
+
+# ── Entornos
+.venv/
+venv/
+env/
+
+# ── IDE
+.idea/
+.vscode/
+*.iml
+
+# ── Datos y modelos (se regeneran o son pesados)
+data/
+artifacts/
+outputs/
+
+# ── Cachés/temporal
+.DS_Store
+Thumbs.db
+*.log
+
+# ── Streamlit
+.streamlit/
